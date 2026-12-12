@@ -1,0 +1,40 @@
+﻿2099d9b | 2026-12-12 | ha25031219 <ha25ags@herts.ac.uk> | chore(repo): initialize main branch and add .gitignore
+ .gitignore | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+2e40d24 | 2026-12-12 | abdulahad248 <Za25ahg@herts.ac.uk> | docs(intro-background): add exact introduction and background research sections
+ docs/01_intro_and_background_notes.md | 20 ++++++++++++++++++++
+ 1 file changed, 20 insertions(+)
+
+389e7e3 | 2026-12-12 | abdulahad248 <Za25ahg@herts.ac.uk> | chore(data): add US School Scores dataset (school_scores.csv)
+ school_scores.csv | 578 ++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 578 insertions(+)
+
+6841dd8 | 2026-12-12 | ha25031219 <ha25ags@herts.ac.uk> | feat(viz): add data prep, summary stats, and boxplot generation in Analysis.R
+ Analysis.R              |  53 ++++++++++++++++++++++++++++++++++++++++++++++++
+ boxplot_gender_math.png | Bin 0 -> 78541 bytes
+ 2 files changed, 53 insertions(+)
+
+0e955e3 | 2026-12-12 | ha25031219 <ha25ags@herts.ac.uk> | feat(viz): add overlapping score distribution histogram and exact visualisation section
+ docs/02_visualisation.md  |  11 +++++++++++
+ histogram_gender_math.png | Bin 0 -> 84689 bytes
+ 2 files changed, 11 insertions(+)
+
+7fff9e4 | 2026-12-12 | khaleel5 <Ka25aeu@herts.ac.uk> | feat(stats): implement Shapiro-Wilk normality and Wilcoxon rank-sum tests in Analysis.R
+ Analysis.R | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+71409fd | 2026-12-12 | khaleel5 <Ka25aeu@herts.ac.uk> | docs(stats): add exact statistical analysis and hypothesis decision section
+ docs/03_statistical_analysis.md | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+651202e | 2026-12-12 | shashidar36 <sa25apz@herts.ac.uk> | docs(evaluation): add workload distribution and exact group evaluation section
+ commit-work-division.txt    | 49 +++++++++++++++++++++++++++++++++++++++++++++
+ docs/04_group_evaluation.md | 14 +++++++++++++
+ 2 files changed, 63 insertions(+)
+
+b1784cc | 2026-12-12 | Zohraan07 <zz25abu@herts.ac.uk> | chore(report): add exact conclusions, references, and compile final report
+ 7COM1079_Final report_template_12225139 copy.docx | Bin 0 -> 179339 bytes
+ docs/05_conclusions_and_references.md             |  14 ++++++++++++++
+ member names.txt                                  |  11 +++++++++++
+ 3 files changed, 25 insertions(+)
