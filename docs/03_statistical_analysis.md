@@ -1,0 +1,5 @@
+﻿Analysis
+Statistical test used to test the hypotheses and output:
+We checked the normality of data of both groups using Shapiro-Wilk tests before selecting the test method and both male (W = 0.9628, p < 0.001) and female (W = 0.9635, p < 0.001) groups failed this normality test. So normal t-test was not appropriate. So we selected two sample Wilcoxon rank-sum test (Mann-Whitney U) because it does not depend on normal distribution of data which gave W=237,034 and p < 2.2e-16 results.
+The null hypothesis is rejected based on the p-value: 
+We reject the null hypothesis because Wilcoxon test gave the p value less than 2.2e-16 which is significantly lower than our significance threshold alpha=0.05. It clearly shows the difference between male and female group’s SAT Math scores across US states from 2005 to 2015. Overall results show that boys scored higher than girls with a mean of 553.91 and a median of 546. Female students had a mean of 518.42 and median of 510. This 36-point difference in both groups’ medians proves that it is not just random noise, but an actual difference.
