@@ -51,3 +51,11 @@ hist_plot <- ggplot(math_data, aes(x = Score, fill = Gender)) +
   theme_minimal()
 
 ggsave("histogram_gender_math.png", hist_plot, width = 7, height = 5)
+
+# normality check using Shapiro-Wilk
+shapiro.test(df.Male.Math)
+shapiro.test(df.Female.Math)
+
+# data is not normal, so run Wilcoxon rank-sum test
+test_res <- wilcox.test(Score ~ Gender, data = math_data)
+print(test_res)
