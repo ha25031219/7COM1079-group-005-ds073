@@ -1,0 +1,14 @@
+﻿Evaluation – group’s experience at 7COM1079
+What went well:
+After mutually deciding our research question of gender gap, everything worked out smoothly. According to our work distribution, one member cleaned the data and prepared the R script and other members handled the report sections and literature review. Collaborating through GitHub made our work even smoother. Shared drafts and files on GitHub helped us detect and correct each other’s formatting mistakes easily. Overall, almost everything worked well.
+Points for improvement:
+If we get a chance to work on a project like this in future, we would spend a little less time on deciding and agreeing on a research question. This time we took a little extra time in filtering and selecting the two appropriate variables from 99 features. Also some of the group members were not comfortable with working on GitHub, so a short practice session on working and commands of GitHub can make things better.
+Group’s time management:
+Throughout the project, our group’s time management was decent. We distributed our work in fixed time slots and completed the work in given time. Final editing of document was a little late from our scheduled time but at the end everything was timely completed.
+Project’s overall judgement:
+Our project was an overall success. We answered our research question properly using clear plots and statistical testing. The template for documentation was followed and word count criteria were also properly met. Other than numerical analysis, this project also taught us teamwork through version control and group deadlines.
+Comment on the GitHub log output:
+Our complete GitHub log is placed in Appendix B which shows the contributions of every group member from initial setup to final analysis of results. This made it easier for us to keep track of every change and to fix errors without overwriting anyone’s work.
+Commit Message: feat(viz): add data prep, summary stats, and boxplot generation in Analysis.R. Built the core R data-preparation and exploratory visualization pipeline for Gender.Male.Math and Gender.Female.Math across 577 state-year records, generating the summary statistics and primary side-by-side boxplot that anchor the group's research question.
+Commit Message: feat(stats): implement Shapiro-Wilk normality and Wilcoxon rank-sum tests in Analysis.R. Added the Shapiro-Wilk normality checks and non-parametric Wilcoxon rank-sum hypothesis test in Analysis.R, establishing the statistical basis for rejecting the null hypothesis at alpha=0.05.
+Commit Message: docs(intro-background): add exact introduction and background research sections. Locked in the formal research question, two-sided hypotheses, dataset scope (577 rows, 99 features, 2005–2015), and literature context guiding the rest of the analysis and report.

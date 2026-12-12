@@ -1,0 +1,49 @@
+7COM1079 – Final Report Task Distribution (Group 5)
+
+Guys, to make things easier and ensure everyone has an equal workload, I've divided the final report into 5 parts. Please take responsibility for your assigned sections and complete them properly, including references, graphs, explanations and any required evidence.
+
+👤 Member 1 – Introduction & Background Research
+• 1.1 Problem statement & research motivation (100 words)
+• 1.2 Dataset description (75 words)
+• 1.3 Research question (50 words)
+• 1.4 Null & alternative hypotheses (100 words)
+• 2.1 Review of at least 3 research papers (200 words)
+• 2.2 Research gap & future directions (100 words)
+
+👤 Member 2 – Visualisation & Data Understanding
+• 3.1 Main visualisation relevant to our RQ (50 words)
+• 3.2 Additional graphs and insights (optional, 50 words)
+• 3.3 Key observations from the data (50 words)
+• Data cleaning and exploration where required
+• Generate graphs directly through R scripts, not screenshots
+• Include appropriate histogram or contingency table, along with labelled plots
+
+👤 Member 3 – Statistical Analysis & R Coding
+• 4.1 Statistical test, justification & output (75 words)
+• 4.2 Interpretation of p-value and hypothesis decision (100 words)
+• Select an appropriate statistical test for our RQ
+• Perform the analysis in R and verify the output
+• Prepare clean, commented R code for Appendix A
+
+👤 Member 4 – Group Evaluation & GitHub
+• 5.1 What went well (75 words)
+• 5.2 Points for improvement (75 words)
+• 5.3 Time management (50 words)
+• 5.4 Overall project judgement (50 words)
+• 5.5 Group changes (if applicable)
+• 5.6 GitHub log commentary (50 words)
+• Review GitHub history and select 3 significant commits
+• Prepare Appendix B (GitHub log)
+
+👤 Member 5 – Conclusions, References & Final Compilation
+• 6.1 Results explained (75 words)
+• 6.2 Interpretation of results (75 words)
+• 6.3 Limitations & future work (50 words)
+• Section 7 – Complete Harvard-style reference list
+• Collect and organise Appendices A & B
+• Compile and check the final report formatting, grammar, citations and consistency
+
+Important:
+We all need to agree on the research question, dataset and hypotheses first. Members 2 and 3 will need to work closely together on visualisation and statistical analysis. Conclusions should only be written once the actual results are available.
+
+Please make sure your assigned sections are completed properly and shared with the group so we can review everything, combine the report and submit it on time. Let's keep communication active and make sure everyone's contribution is reflected in our GitHub work. 🙌
